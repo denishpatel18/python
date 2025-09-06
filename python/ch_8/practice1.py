@@ -1,0 +1,18 @@
+# Definaction :
+# Hiding the implementation details of a class and only showing the
+# essential features to the user.
+
+class Student :
+    
+    def __init__(self , name , marks):
+       self. name = name
+       self.marks = marks
+       
+    def get_avg(self):
+        sum=0
+        for val in self.marks:
+            sum +=val
+        print("Hi",self.name,"Your Avg Score is :", sum/3)
+
+s1 = Student ("Denish" ,[99,80,85])
+s1.get_avg()
